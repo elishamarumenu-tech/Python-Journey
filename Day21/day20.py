@@ -151,4 +151,4 @@ class QuoteGeneratorApp:
 if __name__ == "__main__":
     root = tk.Tk()
     app = QuoteGeneratorApp(root)
-    root.mainloop()
+    root.mainloop()       
